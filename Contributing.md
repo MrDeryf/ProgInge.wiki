@@ -109,7 +109,7 @@ flowchart LR
 Перед началом работы:
 
 ```bash
-git clone https://github.com/<username>/excuse-generator.git
+git clone https://github.com/MrDeryf/ProgInge.git
 cd excuse-generator
 python -m venv venv
 source venv/bin/activate  # или venv\Scripts\activate на Windows
