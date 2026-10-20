@@ -127,9 +127,3 @@ pytest backend/tests/
 ```bash
 ruff check backend/ frontend/
 ```
-
-## Связь с другими разделами
-
-- Архитектура и компоненты — в разделе [Architecture](Architecture).
-- Контракты API — в разделе [API-Documentation](API-Documentation).
-- Общий обзор проекта — на странице [Home](Home).
